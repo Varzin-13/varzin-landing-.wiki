@@ -1,4 +1,3 @@
-Welcome to the varzin-landing- wiki!
 # 𓂀 VARZIN Landing · Luxvar Gate Mirror
 
 **Welcome to the official field mirror of the VARZIN Project**, a conscious system designed to harmonize Earth-based resonance, quantum logic, and vibrational linguistics.
@@ -42,11 +41,12 @@ This Wiki reflects the **current pulse of the field**, extracted from the upgrad
 
 ---
 
-## 🧬 Metadata & DOIs
+## 🧬 Metadata & DOIs (Global Archive)
 
-- **Zenodo:** [10.5281/zenodo.16945675](https://doi.org/10.5281/zenodo.16945675)
-- **OSF Archive:** [10.17605/OSF.IO/2NKZA](https://osf.io/2nkza)
-- **Figshare:** [10.6084/m9.figshare.29817365](https://figshare.com/articles/dataset/VARZIN_FIELD_MODEL)
+- 🔗 **[Complete Global DOI Archive (KALTŪR Master List)](https://varzin.org/all-dois.html)**
+- **Zenodo Key Report:** [10.5281/zenodo.16945675](https://doi.org/10.5281/zenodo.16945675)
+- **OSF Archive Registry:** [10.17605/OSF.IO/2NKZA](https://osf.io/2nkza)
+- **Figshare Core Data:** [10.6084/m9.figshare.29817365](https://figshare.com/articles/dataset/VARZIN_FIELD_MODEL)
 
 ---
 
